@@ -1,10 +1,12 @@
 ## Kto
-- Geodeta
-- Geolog
-- Architect budowlany
-- Architekt wnetrz
-- Budowlancy
-- Kierownik budowy
+#### Geodeta
+#### Geolog
+#### Architect budowlany / Studio Architektoniczne
+- https://www.google.com/search?tbs=lf:1,lf_ui:14&tbm=lcl&sxsrf=ALeKk01Z7oenl1o_IkVlja27XylKDrsgWA:1625899246999&q=studio+architektoniczne&rflfq=1&num=10&sa=X&ved=2ahUKEwjW57rY8tfxAhVjsYsKHZzkBbwQjGp6BAgKEFk&biw=1848&bih=981#rlfi=hd:;si:;mv:[[53.297111148948495,18.829567042248648],[52.95265027448936,17.849037257092398],null,[53.12522579732163,18.339302149670523],11]
+
+#### Architekt wnetrz
+#### Budowlancy
+#### Kierownik budowy
 
 ## Jak znalezc
 - https://fixly.pl
