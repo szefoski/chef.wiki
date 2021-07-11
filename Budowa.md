@@ -10,6 +10,7 @@
 - rurki co 10 cm
 
 ## Pompa ciepła
+- https://www.youtube.com/watch?v=HtnCjSs5AUU&ab_channel=iZZiinstalacje
 - zabezpieczenie przed zamarznieciem pompy
 - przy monobloku nie trzeba robic corocznych prob szczelnosci
 
