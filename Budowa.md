@@ -9,6 +9,9 @@
 - Piana Pur
 - Wełna mineralna
 
+## Garaz
+- z mozliwoscia ogrzewania i nieogrzewania. Jak zabezpieczyc garaz przed grzybem plesnia gdy nie bedzie ogrzewany.
+
 ## Ogrzewanie podlogowe
 - https://www.youtube.com/watch?v=Awv9Qzc1ZpA&ab_channel=CNCPOMPYCIEP%C5%81A
 - rurki co 10 cm
