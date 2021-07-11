@@ -1,4 +1,5 @@
 ## Izolacja i ocieplenie fundamentow
+- https://www.youtube.com/watch?v=8gok5MawlFM&ab_channel=MARCINBUDUJE
 
 ## Ocieplenie scian z zewnatrz
 - Styropian grafitowy 20/25 cm
