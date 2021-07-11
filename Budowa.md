@@ -6,4 +6,5 @@
 - Wełna mineralna
 
 ## Ogrzewanie podlogowe
+- https://www.youtube.com/watch?v=Awv9Qzc1ZpA&ab_channel=CNCPOMPYCIEP%C5%81A
 - rurki co 10 cm
