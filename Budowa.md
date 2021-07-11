@@ -25,4 +25,6 @@
 - Garaz nie ma byc podpiety do rekuperacji
 
 ## Elewacja
+- https://www.youtube.com/watch?v=JayT7g2HFyQ
+- https://www.youtube.com/watch?v=hA9vanjU5Kk
 - czesciowo drewniana lub drewnopodobna
