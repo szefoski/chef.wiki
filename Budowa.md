@@ -10,7 +10,7 @@
 - Wełna mineralna
 
 ## Garaz
-- z mozliwoscia ogrzewania i nieogrzewania. Jak zabezpieczyc garaz przed grzybem plesnia gdy nie bedzie ogrzewany.
+- z mozliwoscia ogrzewania i nieogrzewania. Jak zabezpieczyc garaz przed grzybem plesnia gdy nie bedzie ogrzewany. a Moze zawsze ogrzewac do minimum 7 stopni?
 
 ## Ogrzewanie podlogowe
 - https://www.youtube.com/watch?v=Awv9Qzc1ZpA&ab_channel=CNCPOMPYCIEP%C5%81A
