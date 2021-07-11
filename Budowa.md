@@ -11,6 +11,7 @@
 
 ## Pompa ciepła
 - zabezpieczenie przed zamarznieciem pompy
+- przy monobloku nie trzeba robic corocznych prob szczelnosci
 
 ## Rekuperacja
 - Garaz nie ma byc podpiety do rekuperacji
