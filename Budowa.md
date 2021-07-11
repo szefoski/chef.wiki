@@ -23,3 +23,6 @@
 
 ## Rekuperacja
 - Garaz nie ma byc podpiety do rekuperacji
+
+## Elewacja
+- czesciowo drewniana lub drewnopodobna
