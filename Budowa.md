@@ -4,3 +4,6 @@
 ## Ocieplenie poddasza
 - Piana Pur
 - Wełna mineralna
+
+## Ogrzewanie podlogowe
+- rurki co 10 cm
