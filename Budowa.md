@@ -2,6 +2,7 @@
 - https://www.youtube.com/watch?v=8gok5MawlFM&ab_channel=MARCINBUDUJE
 
 ## Ocieplenie scian z zewnatrz
+- wełna skalna
 - Styropian grafitowy 20/25 cm
 
 ## Ocieplenie poddasza
