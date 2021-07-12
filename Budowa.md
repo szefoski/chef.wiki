@@ -1,3 +1,18 @@
+## Listwa funkcjonalna pomieszczen
+- 40m salon z kuchnia i spizarnia
+- 20m sypialnia z garderoba
+- 15m sypialnia
+- 15m sypialnia
+- 15m buiro
+- 10m kotlownia
+- 10m lazienka z toaleta
+- 5m lazienka z toaleta
+- 55m garaz dwustanowiskowy ze skladem narzedzi ogrodowych
+- hol
+- wiatrolap
+
+
+
 ## Izolacja i ocieplenie fundamentow
 - https://www.youtube.com/watch?v=8gok5MawlFM&ab_channel=MARCINBUDUJE
 
