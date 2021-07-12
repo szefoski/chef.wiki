@@ -5,3 +5,4 @@
 
 ## Instrukcja
 - https://www.youtube.com/watch?v=uo4O_vV0ESA&ab_channel=PiotrOlczak
+- https://www.youtube.com/watch?v=oWZEji3c8Bs&ab_channel=NaRobocie
