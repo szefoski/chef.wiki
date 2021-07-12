@@ -46,7 +46,8 @@
 - https://izzifast.cennik24.pl/izzifast/szafa-hydraulicznaizzifast-z-pompa-ciepla-izzifast-r290-9038
 
 #### Marka
-- Buderus
+- Buderus (lepsza)
+- Gree (bardziej budzetowa)
 
 ## Rekuperacja
 - https://www.youtube.com/watch?v=6zT--Rc6Zms&ab_channel=iZZiinstalacje
