@@ -44,6 +44,7 @@
 - przy monobloku nie trzeba robic corocznych prob szczelnosci
 - https://www.insteko.pl/cennik.php
 - https://izzifast.cennik24.pl/izzifast/szafa-hydraulicznaizzifast-z-pompa-ciepla-izzifast-r290-9038
+- stawiac na stopie fundamentowej
 
 #### Marka
 - Buderus (lepsza)
@@ -57,3 +58,6 @@
 - https://www.youtube.com/watch?v=JayT7g2HFyQ
 - https://www.youtube.com/watch?v=hA9vanjU5Kk
 - czesciowo drewniana lub drewnopodobna
+
+## Klimatyzacja
+- stawiac na stopie fundamentowej
