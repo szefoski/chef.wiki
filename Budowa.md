@@ -3,7 +3,7 @@
 - 20m sypialnia z garderoba
 - 15m sypialnia
 - 15m sypialnia
-- 15m buiro
+- 15m-20m biuro
 - 10m kotlownia
 - 10m lazienka z toaleta
 - 5m lazienka z toaleta
