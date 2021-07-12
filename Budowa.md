@@ -1,3 +1,7 @@
+## Jakich bledow uniknac
+- https://www.youtube.com/watch?v=yMU6DvJ4q4U
+- https://www.youtube.com/watch?v=WWaIw7iI9xc
+
 ## Listwa funkcjonalna pomieszczen
 - 40m salon z kuchnia i spizarnia
 - 20m sypialnia z garderoba
@@ -17,6 +21,7 @@
 - https://www.youtube.com/watch?v=8gok5MawlFM&ab_channel=MARCINBUDUJE
 
 ## Ocieplenie scian z zewnatrz
+- sciana trojwarstwowa
 - wełna skalna
 - Styropian grafitowy 20/25 cm
 
