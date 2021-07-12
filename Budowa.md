@@ -35,6 +35,7 @@
 - https://www.youtube.com/watch?v=HtnCjSs5AUU&ab_channel=iZZiinstalacje
 - zabezpieczenie przed zamarznieciem pompy
 - przy monobloku nie trzeba robic corocznych prob szczelnosci
+- https://www.insteko.pl/cennik.php
 
 ## Rekuperacja
 - Garaz nie ma byc podpiety do rekuperacji
