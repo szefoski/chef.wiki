@@ -9,7 +9,7 @@
 - 5m lazienka z toaleta
 - 55m garaz dwustanowiskowy ze skladem narzedzi ogrodowych
 - hol
-- wiatrolap
+- wiatrolap 7m-8m
 
 
 
