@@ -34,7 +34,7 @@
 
 ## Ogrzewanie podlogowe
 - https://www.youtube.com/watch?v=Awv9Qzc1ZpA&ab_channel=CNCPOMPYCIEP%C5%81A
-- rurki co 10 cm
+- rurki co 10 - 15 cm
 - rurki 17stki
 - dlugosc petli 60-70 metrow
 
