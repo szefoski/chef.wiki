@@ -56,6 +56,7 @@
 - Garaz nie ma byc podpiety do rekuperacji
 - wytłumić hałas
 - dobrze zaizolowac na poddaszu zeby sie nie wychladzalo i woda nie skraplala
+- rury spiro koniecznie dac na zagieciach
 - projekt z https://peflex.pl/ ???
 
 ## Elewacja
