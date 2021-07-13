@@ -45,6 +45,7 @@
 - https://www.insteko.pl/cennik.php
 - https://izzifast.cennik24.pl/izzifast/szafa-hydraulicznaizzifast-z-pompa-ciepla-izzifast-r290-9038
 - stawiac na stopie fundamentowej
+- zawór antyzamrożeniowy
 
 #### Marka
 - Buderus (lepsza)
