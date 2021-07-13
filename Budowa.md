@@ -59,6 +59,7 @@
 - rury spiro koniecznie dac na zagieciach
 - rury sonodec po prostej zeby tlumic halas
 - projekt z https://peflex.pl/ ???
+- centrala reQnet HRV czy Izzifast
 
 ## Elewacja
 - https://www.youtube.com/watch?v=JayT7g2HFyQ
