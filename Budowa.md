@@ -54,6 +54,8 @@
 ## Rekuperacja
 - https://www.youtube.com/watch?v=6zT--Rc6Zms&ab_channel=iZZiinstalacje
 - Garaz nie ma byc podpiety do rekuperacji
+- wytłumić hałas
+- dobrze zaizolowac na poddaszu zeby sie nie wychladzalo i woda nie skraplala
 - projekt z https://peflex.pl/ ???
 
 ## Elewacja
