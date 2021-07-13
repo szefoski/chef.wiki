@@ -8,7 +8,7 @@
 - 15m sypialnia
 - 15m sypialnia
 - 15m-20m biuro
-- 10m kotlownia
+- 10m kotlownia i pralnia
 - 10m lazienka z toaleta
 - 5m lazienka z toaleta
 - 55m garaz dwustanowiskowy ze skladem narzedzi ogrodowych
