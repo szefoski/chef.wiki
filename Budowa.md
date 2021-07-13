@@ -61,6 +61,7 @@
 - projekt z https://peflex.pl/ ???
 - centrala reQnet HRV (reQnet wyzszej jakosci) czy Izzifast
 - do czerpni ocieplenie minimum 50mm
+- rury zielone minimum 75
 - laczenie: https://www.youtube.com/watch?v=jffbbE7gHqg
 
 ## Elewacja
