@@ -57,6 +57,7 @@
 - wytłumić hałas
 - dobrze zaizolowac na poddaszu zeby sie nie wychladzalo i woda nie skraplala
 - rury spiro koniecznie dac na zagieciach
+- rury sonodec po prostej zeby tlumic halas
 - projekt z https://peflex.pl/ ???
 
 ## Elewacja
