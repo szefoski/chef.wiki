@@ -60,6 +60,7 @@
 - rury sonodec po prostej zeby tlumic halas
 - projekt z https://peflex.pl/ ???
 - centrala reQnet HRV (reQnet wyzszej jakosci) czy Izzifast
+- do czerpni ocieplenie minimum 50mm
 
 ## Elewacja
 - https://www.youtube.com/watch?v=JayT7g2HFyQ
