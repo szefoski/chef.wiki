@@ -70,6 +70,7 @@
 - do czerpni ocieplenie minimum 50mm
 - rury zielone minimum 75
 - laczenie: https://www.youtube.com/watch?v=jffbbE7gHqg
+- Bypass 100%
 
 ## Elewacja
 - https://www.youtube.com/watch?v=JayT7g2HFyQ
