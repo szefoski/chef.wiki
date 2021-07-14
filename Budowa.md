@@ -31,6 +31,7 @@
 - https://www.youtube.com/watch?v=fFKKrgpbjy0&ab_channel=MajsterPol
 - https://www.youtube.com/watch?v=-202WBqhU6k&ab_channel=nowoscibudowlanepl
 - https://www.youtube.com/watch?v=pTpx8FClGcE&ab_channel=Codzi%C5%9Brobimy
+- https://www.youtube.com/watch?v=kS-gCSo5W0E&ab_channel=Kabex
 
 ## Tynk
 - Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
