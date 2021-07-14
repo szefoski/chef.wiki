@@ -28,6 +28,9 @@
 #### filmy
 - https://www.youtube.com/watch?v=eD4lkoSjWDU&ab_channel=Budio
 - https://www.youtube.com/watch?v=6ac3Mxwi93g&ab_channel=Budio
+- https://www.youtube.com/watch?v=fFKKrgpbjy0&ab_channel=MajsterPol
+- https://www.youtube.com/watch?v=-202WBqhU6k&ab_channel=nowoscibudowlanepl
+- https://www.youtube.com/watch?v=pTpx8FClGcE&ab_channel=Codzi%C5%9Brobimy
 
 ## Tynk
 - Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
