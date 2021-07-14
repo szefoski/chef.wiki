@@ -25,6 +25,9 @@
 - wełna skalna
 - Styropian grafitowy 20/25 cm
 
+#### filmy
+- https://www.youtube.com/watch?v=eD4lkoSjWDU&ab_channel=Budio
+
 ## Ocieplenie poddasza
 - Piana Pur
 - Wełna mineralna
