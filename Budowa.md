@@ -27,6 +27,10 @@
 
 #### filmy
 - https://www.youtube.com/watch?v=eD4lkoSjWDU&ab_channel=Budio
+- https://www.youtube.com/watch?v=6ac3Mxwi93g&ab_channel=Budio
+
+## Tynk
+- Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
 
 ## Ocieplenie poddasza
 - Piana Pur
