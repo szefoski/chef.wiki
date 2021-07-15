@@ -48,6 +48,7 @@
 - rurki co 10 - 15 cm
 - duze przeplywy maja byc w rurkach, (rurki 17stki ??)
 - dlugosc petli 60-70 metrow, nie przekraczac 90m
+- moze tez dac scienne jak trzeba na niektorych scianach ale do metra wysokosci
 
 ## Pompa ciepła
 - https://www.youtube.com/watch?v=HtnCjSs5AUU&ab_channel=iZZiinstalacje
