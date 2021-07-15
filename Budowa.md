@@ -37,8 +37,10 @@
 - Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
 
 ## Ocieplenie poddasza
-- Piana Pur (piana raczej lepsza)
-- Wełna mineralna
+#### Piana Pur (piana raczej lepsza)
+- niepalna, klasa E
+- odpowidnia lambda
+#### Wełna mineralna
 
 ## Garaz
 - z mozliwoscia ogrzewania i nieogrzewania. Jak zabezpieczyc garaz przed grzybem plesnia gdy nie bedzie ogrzewany. a Moze zawsze ogrzewac do minimum 7 stopni?
