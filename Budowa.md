@@ -37,7 +37,7 @@
 - Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
 
 ## Ocieplenie poddasza
-- Piana Pur
+- Piana Pur (piana raczej lepsza)
 - Wełna mineralna
 
 ## Garaz
