@@ -15,3 +15,4 @@
 https://sprzedajemy.pl/temat/blacha+trapezowa+bydgoszcz
 - https://www.youtube.com/watch?v=CRpXWgdoNdc&ab_channel=pawelacokana%C5%82narz%C4%99dziowy
 - https://www.youtube.com/watch?v=lIAQViN_iP8&ab_channel=KubaWodzi%C5%84ski
+- https://www.youtube.com/watch?time_continue=82&v=FYa8FbdxhBo&feature=emb_logo&ab_channel=ShadowComic
