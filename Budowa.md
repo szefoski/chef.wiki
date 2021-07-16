@@ -52,6 +52,7 @@
 - duze przeplywy maja byc w rurkach, (rurki 17stki ??)
 - dlugosc petli 60-70 metrow, nie przekraczac 90m
 - moze tez dac scienne jak trzeba na niektorych scianach ale do metra wysokosci
+- termostat do ogrzewania podlogowego???
 
 ## Rekuperacja
 - https://www.youtube.com/watch?v=6zT--Rc6Zms&ab_channel=iZZiinstalacje
