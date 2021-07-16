@@ -13,4 +13,5 @@
 - szkielet ze stempli
 - obicie z blachy trapezowaj
 https://sprzedajemy.pl/temat/blacha+trapezowa+bydgoszcz
+- https://www.youtube.com/watch?v=CRpXWgdoNdc&ab_channel=pawelacokana%C5%82narz%C4%99dziowy
 - https://www.youtube.com/watch?v=lIAQViN_iP8&ab_channel=KubaWodzi%C5%84ski
