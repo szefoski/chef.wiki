@@ -1,3 +1,4 @@
+# Ogrodzenie
 ## Impregnat
 - Maxolin https://www.castorama.pl/maxolin-sr-do-dr-przed-proch-3l-id-1097686.html?store=0&exactc=7b548adcd9a73a19fecbfd33750c36b8&keyword=pla_wszystkie_smart_pm&gclid=Cj0KCQjw0K-HBhDDARIsAFJ6UGi0i8izH-jV6uvFnE5uNi3sSKqVffmChXxleaSzg8LiRlpymArStJ4aAvnyEALw_wcB
 - Slipersolja https://www.jula.pl/catalog/artykuly-budowlane-i-farby/farby-i-fugi/farby-zewnetrzne/oleje-do-drewna/olej-podkladowy-007364/
@@ -7,3 +8,8 @@
 - https://www.youtube.com/watch?v=uo4O_vV0ESA&ab_channel=PiotrOlczak
 - https://www.youtube.com/watch?v=oWZEji3c8Bs&ab_channel=NaRobocie
 - https://www.youtube.com/watch?v=Lbhm2o9_Cvs&ab_channel=ProgramistaNaBudowie
+
+# Garaz
+- szkielet ze stempli
+- obicie z blachy trapezowaj
+- https://www.youtube.com/watch?v=lIAQViN_iP8&ab_channel=KubaWodzi%C5%84ski
