@@ -4,6 +4,8 @@
 
 https://allegro.pl/oferta/drewno-lata-dachowa-6x4x4-arkadia-lwowek-slaski-7832323342?reco_id=5af67f57-e800-11eb-ae04-bc97e12c9ee0&sid=f8bddad5d737919e6c726c989b66bdbe96499e13bc806f55bd0c404f69ac7020
 
+- https://matbud-torun.pl (rozmawiac z Bartkiem, polecany przez Jarka)
+
 ## Składy drewna
 - http://www.tartak-joltex.pl
 - https://skladydrzewne.pl
