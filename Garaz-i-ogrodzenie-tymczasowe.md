@@ -26,3 +26,8 @@ https://sprzedajemy.pl/temat/blacha+trapezowa+bydgoszcz
 - łata
 - jętka
 - krawędziak
+
+# Studnia
+- https://www.olx.pl/d/oferta/studnia-glebinowa-wiercenie-studni-hydroforowa-woda-za-darmo-CID619-IDJZWE5.html#44424246fe;promoted
+- https://www.olx.pl/d/oferta/reczne-wiercenie-studni-100-pln-CID619-IDDFflD.html#a291ebf72e
+- https://www.olx.pl/d/oferta/studnie-wiercenie-studni-glebinowych-wlasna-woda-studnia-odwierty-CID628-IDfI0mz.html#28cee34707
