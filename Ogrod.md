@@ -13,3 +13,6 @@
 
 ### Sadzenie
 - https://www.youtube.com/watch?v=hh0zZPDuC3U&ab_channel=EchaLe%C5%9Bne
+
+### Kasztan
+- http://4poryroku.net/Brazowe-plamy-na-lisciach-kasztanowca.html
