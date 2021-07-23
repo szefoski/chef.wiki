@@ -19,6 +19,9 @@ https://sprzedajemy.pl/temat/blacha+trapezowa+bydgoszcz
 - https://www.youtube.com/watch?time_continue=82&v=FYa8FbdxhBo&feature=emb_logo&ab_channel=ShadowComic
 - https://www.youtube.com/watch?v=E7-Ep7tSb9E&ab_channel=ProgramistaNaBudowie
 
+### Blacha
+- https://www.olx.pl/d/oferta/blacha-trapezowa-t-18-producent-transport-cala-pl-CID628-IDx6PtV.html#c45e1edfed;promoted
+
 ## Polaczenia ciesielskie
 
 # Rodzaje drewna
