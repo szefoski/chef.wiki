@@ -1,0 +1,1 @@
+http://www.zgk.soleckujawski.pl/gospodarka-wodno-kanalizacyjna/przylaczenie-do-sieci/
