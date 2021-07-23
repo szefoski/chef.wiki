@@ -21,6 +21,7 @@ https://sprzedajemy.pl/temat/blacha+trapezowa+bydgoszcz
 
 ### Blacha
 - https://www.olx.pl/d/oferta/blacha-trapezowa-t-18-producent-transport-cala-pl-CID628-IDx6PtV.html#c45e1edfed;promoted
+- https://www.olx.pl/dom-ogrod/materialy-budowlane/bydgoszcz/q-blacha-trapezowa/?search%5Border%5D=filter_float_price%3Aasc&search%5Bdist%5D=75
 
 ## Polaczenia ciesielskie
 
