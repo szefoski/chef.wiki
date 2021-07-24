@@ -7,7 +7,7 @@
 | Sypialnia                       | 15              |
 | Sypialnia                       | 15              |
 | Biuro                           | 15-20           |
-| Kotlownia i pralnia i suszarnia | 10              |
+| Kotlownia, pralnia i suszarnia  | 10              |
 | Lazienka z toaleta              | 8               |
 | Lazienka z toaleta              | 4               |
 | Wiatrolap                       | 7 ??            |
