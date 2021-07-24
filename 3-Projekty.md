@@ -8,11 +8,11 @@
 | Sypialnia                       | 15              |
 | Biuro                           | 15-20           |
 | Kotlownia i pralnia i suszarnia | 10              |
-| Lazienka z toaleta              | 8m              |
-| Lazienka z toaleta              | 4m              |
-| Wiatrolap                       | 7m ??           |
+| Lazienka z toaleta              | 8               |
+| Lazienka z toaleta              | 4               |
+| Wiatrolap                       | 7 ??            |
 | hol                             |                 |
-| Garaz ze skladem narzedzi       | 55m             |
+| Garaz ze skladem narzedzi       | 55              |
 
 ### Pomysły
 - Garaż ma byc w polaczony z budynkiem ale oddzielony termicznie. Na osobnych fundamentach?
