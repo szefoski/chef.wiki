@@ -17,6 +17,8 @@
 | Garaz ze skladem narzedzi       | 55              | |
 
 ### Pomysły
+### Salon
+- Fajnie jak by sufit byl w salonie otwrty i by bylo widac krokwie lub belke wiązarową/stropową lub jętke
 #### Garaż
 - Ma byc w polaczony z budynkiem ale oddzielony termicznie, lecz z pociagnieta podlogowka w razie jak by trzeba bylo ciezka zima ogrzac. Na osobnych fundamentach?
 - https://youtu.be/P28mmi_NjWk?t=121
