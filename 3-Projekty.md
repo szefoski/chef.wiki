@@ -1,5 +1,8 @@
 ## Dom
 ### Listwa funkcjonalna pomieszczen
+| Pomieszczenie | Powierzchnia |
+| -             | -            |
+| salon z kuchnia i spizarnia | 40 |
 - 40m salon z kuchnia i spizarnia
 - 20m sypialnia z garderoba
 - 15m sypialnia
