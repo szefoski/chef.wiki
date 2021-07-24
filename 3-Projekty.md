@@ -8,8 +8,8 @@
 | Sypialnia                       | 15              | |
 | Biuro                           | 15-20           | |
 | Kotlownia, pralnia i suszarnia  | 10              | |
-| Lazienka z toaleta              | 8               | |
-| Lazienka z toaleta              | 4               | |
+| Lazienka z toaleta i wanna      | 8               | |
+| Lazienka z toaleta i prysznicem | 4               | |
 | Wiatrolap                       | 7 ??            | |
 | hol                             |                 | |
 | **SUMA**                        | **124**         | |
