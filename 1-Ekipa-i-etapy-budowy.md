@@ -1,3 +1,9 @@
+## Etapy
+| Etap | Kto |
+| - | - |
+| Mapa do celow projektowych | Geodeta |
+
+
 ## Kto
 #### Geodeta
 #### Geolog
