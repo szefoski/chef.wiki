@@ -5,3 +5,6 @@
 - Deco
 - BLUEVOLUTION 92
 - Drutex
+
+### Rolety czy zaluzje
+- uwazac zeby nie bylo mostkow cieplnych
