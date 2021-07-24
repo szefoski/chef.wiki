@@ -17,4 +17,6 @@
 | Garaz ze skladem narzedzi       | 55              | |
 
 ### Pomysły
-- Garaż ma byc w polaczony z budynkiem ale oddzielony termicznie. Na osobnych fundamentach?
+#### Garaż
+- Ma byc w polaczony z budynkiem ale oddzielony termicznie, lecz z pociagnieta podlogowka w razie jak by trzeba bylo ciezka zima ogrzac. Na osobnych fundamentach?
+- https://youtu.be/P28mmi_NjWk?t=121
