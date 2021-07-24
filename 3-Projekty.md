@@ -13,6 +13,7 @@
 | Wiatrolap                       | 7 ??            |
 | hol                             |                 |
 | **SUMA**                        | **124**         |
+|                                 |                 |
 | Garaz ze skladem narzedzi       | 55              |
 
 ### Pomysły
