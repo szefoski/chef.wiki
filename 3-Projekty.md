@@ -23,7 +23,10 @@
 - Garaż ma przylegać do domu
 - Garaż ma byc oddzielony termicznie od domu lecz wejscie do garazu ma byc takze z domu (Na osobnych fundamentach?)
 - Sam dom w ksztalcie prostokata lub kwadratu, dom z garazem nie musi miec ksztalu prostokata lub kwadratu, moze byc np. w ksztalcie litery "L"
-- Taras ma byc poza obrysem budynku
+- Taras ma byc poza obrysem budynku, "dostawiany" jak garaz
+- Pompa ciepla
+- Rekuperacja
+- Dach bez kominow
 
 
 ### Pomysły
