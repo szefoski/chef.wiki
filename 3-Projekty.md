@@ -16,6 +16,16 @@
 |                                   |                 | |
 | Garaz + pomieszczenie gospodarcze | 55              | |
 
+### Zalozenia
+**Wyraz "dom" jest traktowany jako czesc budynku bez garazu**
+
+- Dom pasywny / energooszczedny
+- Garaż ma przylegać do domu
+- Garaż ma byc oddzielony termicznie od domu lecz wejscie do garazu ma byc takze z domu (Na osobnych fundamentach?)
+- Sam dom w ksztalcie prostokata lub kwadratu, dom z garazem nie musi miec ksztalu prostokata lub kwadratu, moze byc np. w ksztalcie litery "L"
+- Taras ma byc poza obrysem budynku
+
+
 ### Pomysły
 ### Salon
 - Fajnie jak by sufit byl w salonie otawrty i by bylo widac krokwie lub belke wiązarową/stropową lub jętke czy co tam bedzie:
