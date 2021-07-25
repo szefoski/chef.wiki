@@ -7,6 +7,7 @@
 ## Kto
 #### Geodeta
 #### Geolog
+https://www.badania-geologiczne.pl/solec-kujawski/
 #### Architect budowlany / Studio Architektoniczne
 - Jak wyglada proces projektowy oraz wspolpraca z pracownia
 - Sprawdzic portfolio
