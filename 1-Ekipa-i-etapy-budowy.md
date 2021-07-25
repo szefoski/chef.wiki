@@ -1,6 +1,7 @@
 ## Etapy
 | Etap | Kto |
 | - | - |
+| Mapa zasadnicza | Geodeta |
 | Mapa sytuacyjno-wysokościowa | Geodeta |
 | Mapa do celow projektowych | Geodeta |
 
