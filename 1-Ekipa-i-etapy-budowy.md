@@ -7,7 +7,11 @@
 ## Kto
 #### Geodeta
 #### Geolog
-https://www.badania-geologiczne.pl/solec-kujawski/
+- https://www.soil.pl/
+- http://geolog-bydgoszcz.pl/badania-pod-budowe/
+- http://www.gruntownia.bydgoszcz.pl/najczesciej-zadawane-pytania
+- https://www.olx.pl/d/oferta/badania-gruntu-wiercenia-geologiczne-geolog-opinia-geotechniczna-CID619-IDKyjeE.html#5e93c41902
+- https://www.badania-geologiczne.pl/solec-kujawski/
 #### Architect budowlany / Studio Architektoniczne
 - Jak wyglada proces projektowy oraz wspolpraca z pracownia
 - Sprawdzic portfolio
