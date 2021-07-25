@@ -37,6 +37,8 @@
 - Tynk silikonowy https://www.youtube.com/watch?v=mAz5wUCZOK0&ab_channel=Budio
 
 ## Ocieplenie poddasza
+#### video
+- https://www.youtube.com/watch?v=IykHPfo6EGE&ab_channel=RacjonalneBudowanie
 #### Piana Pur
 - niepalna, klasa E
 - odpowidnia lambda
