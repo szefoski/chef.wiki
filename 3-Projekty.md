@@ -14,7 +14,7 @@
 | hol                               |                 | |
 | **SUMA**                          | **124**         | |
 |                                   |                 | |
-| Garaz + pomieszczenie gospodarcze | 55              | |
+| Garaz ze schowkiem na narzedzia   | 55              | |
 
 ### Zalozenia
 **Wyraz "dom" jest traktowany jako czesc budynku bez garazu**
