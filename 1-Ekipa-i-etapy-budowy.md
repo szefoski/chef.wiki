@@ -7,9 +7,11 @@
 ## Kto
 #### Geodeta
 #### Geolog
+- http://www.gruntownia.bydgoszcz.pl/najczesciej-zadawane-pytania ****
+
+http://www.zgk.soleckujawski.pl/wp-content/uploads/2017/02/Oczyszcz.-%C5%9Bciek%C3%B3w-deszcz.-badania-geotechniczne.pdf
 - https://www.soil.pl/
 - http://geolog-bydgoszcz.pl/badania-pod-budowe/
-- http://www.gruntownia.bydgoszcz.pl/najczesciej-zadawane-pytania
 - https://www.olx.pl/d/oferta/badania-gruntu-wiercenia-geologiczne-geolog-opinia-geotechniczna-CID619-IDKyjeE.html#5e93c41902
 - https://www.badania-geologiczne.pl/solec-kujawski/
 #### Architect budowlany / Studio Architektoniczne
