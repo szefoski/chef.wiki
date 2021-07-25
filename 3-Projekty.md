@@ -4,8 +4,8 @@
 | -----------------------------     | --------------- | - |
 | Salon z kuchnia i spizarnia       | 40              | |
 | Sypialnia z garderoba             | 20              | |
-| Sypialnia                         | 15              | |
-| Sypialnia                         | 15              | |
+| Sypialnia / pokój                 | 15              | |
+| Sypialnia / pokój                 | 15              | |
 | Biuro                             | 15-20           | |
 | Kotlownia, pralnia i suszarnia    | 10              | |
 | Lazienka z toaleta i wanna        | 8               | |
