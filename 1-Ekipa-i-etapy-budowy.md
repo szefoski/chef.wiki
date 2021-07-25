@@ -3,7 +3,8 @@ https://kb.pl/porady/mapa-sytuacyjno-wysokosciowa-rodzaje-cena-gdzie-uzyskac/
 
 | Nazwa | Kto | Start | Stop | Data |
 | - | - | - | - | - |
-| Mapa zasadnicza | geodeta / investor | Start | | |
+| Mapa zasadnicza | geodeta / investor | | | |
+| Projekt domu | archtect / investor | | | |
 | Mapa do celow projektowych / sytuacyjno-wysokościowa | Geodeta | | | |
 | Mapa do celow projektowych | Geodeta | | | |
 
