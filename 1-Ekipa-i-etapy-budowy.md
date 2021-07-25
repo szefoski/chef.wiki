@@ -1,9 +1,11 @@
 ## Etapy
-| Etap | Kto |
-| - | - |
-| Mapa zasadnicza | Geodeta |
-| Mapa sytuacyjno-wysokościowa | Geodeta |
-| Mapa do celow projektowych | Geodeta |
+https://kb.pl/porady/mapa-sytuacyjno-wysokosciowa-rodzaje-cena-gdzie-uzyskac/
+
+| Nazwa | Kto | Start | Stop |
+| - | - | - | - |
+| Mapa zasadnicza | Geodeta | Start | |
+| Mapa sytuacyjno-wysokościowa | Geodeta | | |
+| Mapa do celow projektowych | Geodeta | | |
 
 
 ## Kto
